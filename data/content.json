@@ -40,7 +40,7 @@
       {
         "provider": "google",
         "login": "emailofshahriar@gmail.com",
-        "role": "editor",
+        "role": "admin",
         "sections": []
       }
     ],
