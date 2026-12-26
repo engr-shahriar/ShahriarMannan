@@ -1,0 +1,985 @@
+{
+  "site": {
+    "name": "Md. Shahriar Mannan Shourobh",
+    "role": "Core Network Operations Manager | ISP & IIG Networks",
+    "logoText": "Shahriar Mannan",
+    "logo": "",
+    "favicon": "assets/uploads/favicon.svg",
+    "metaDescription": "Md. Shahriar Mannan Shourobh - Core Network Operations Manager. 15 years in ISP and IIG core IP and transmission networks across Cisco, Juniper and Huawei.",
+    "footerText": "Core Network Operations | ISP & IIG",
+    "resumeUrl": "",
+    "theme": {
+      "preset": "aurora",
+      "primary": "#2563eb",
+      "accent": "#14b8a6",
+      "mode": "dark",
+      "font": "Inter",
+      "headingFont": "Space Grotesk",
+      "rounded": "large"
+    },
+    "social": [
+      {
+        "network": "whatsapp",
+        "url": "https://wa.me/8801818664214"
+      },
+      {
+        "network": "email",
+        "url": "mailto:shahriarshourobh@gmail.com"
+      }
+    ],
+    "navMode": "scroll"
+  },
+  "access": {
+    "users": [
+      {
+        "provider": "github",
+        "login": "engr-shahriar",
+        "role": "admin",
+        "sections": []
+      }
+    ],
+    "googleClientId": "",
+    "helperWorker": "",
+    "oauthClientId": "Ov23liM205jbYEfpu3il",
+    "oauthWorker": "https://ancient-bird-5316.emailofshahriar.workers.dev",
+    "repo": {
+      "owner": "engr-shahriar",
+      "repo": "ShahriarMannan",
+      "branch": "main"
+    }
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "type": "page",
+      "target": "home",
+      "visible": true
+    },
+    {
+      "label": "About",
+      "type": "page",
+      "target": "about",
+      "visible": true
+    },
+    {
+      "label": "Skills",
+      "type": "page",
+      "target": "skills",
+      "visible": true
+    },
+    {
+      "label": "Experience",
+      "type": "page",
+      "target": "experience",
+      "visible": true
+    },
+    {
+      "label": "Education",
+      "type": "page",
+      "target": "education",
+      "visible": true
+    },
+    {
+      "label": "Services",
+      "type": "page",
+      "target": "services",
+      "visible": true
+    },
+    {
+      "label": "Portfolio",
+      "type": "page",
+      "target": "portfolio",
+      "visible": true
+    },
+    {
+      "label": "Contact",
+      "type": "page",
+      "target": "contact",
+      "visible": true
+    }
+  ],
+  "home": {
+    "hero": {
+      "badge": "Core Network Operation at BEXIMCO IT Division",
+      "greeting": "Hi!",
+      "title": "I'm Shahriar Mannan",
+      "typedPrefix": "and I'm",
+      "typedRoles": [
+        "a Core Network Operations Manager",
+        "an ISP & IIG Network Engineer",
+        "a CCNP Enterprise & Security Engineer",
+        "a Multi-Vendor Network Specialist"
+      ],
+      "subtitle": "Network engineer with 15 years of experience designing, deploying and governing ISP and IIG core IP and transmission infrastructure.",
+      "image": "assets/uploads/profile.jpg",
+      "primaryButton": {
+        "label": "Contact Me",
+        "link": "#/contact"
+      },
+      "secondaryButton": {
+        "label": "See my work",
+        "link": "#/portfolio"
+      }
+    },
+    "stats": [
+      {
+        "value": "15",
+        "label": "Years experience"
+      },
+      {
+        "value": "8",
+        "label": "Cisco & Juniper certifications"
+      },
+      {
+        "value": "3",
+        "label": "Vendor platforms: Cisco, Juniper, Huawei"
+      }
+    ],
+    "sections": [
+      {
+        "key": "about",
+        "visible": true,
+        "title": "About Me",
+        "subtitle": "Professional profile",
+        "limit": 0,
+        "buttons": [
+          {
+            "label": "More details",
+            "link": "#/about"
+          }
+        ]
+      },
+      {
+        "key": "skills",
+        "visible": true,
+        "title": "Skills",
+        "subtitle": "Key proficiencies and technologies",
+        "limit": 0,
+        "buttons": [
+          {
+            "label": "More details",
+            "link": "#/skills"
+          }
+        ]
+      },
+      {
+        "key": "experience",
+        "visible": true,
+        "title": "Experience & Education",
+        "subtitle": "From network operation to core network management",
+        "limit": 0,
+        "buttons": [
+          {
+            "label": "Experience details",
+            "link": "#/experience"
+          },
+          {
+            "label": "Education details",
+            "link": "#/education"
+          }
+        ]
+      },
+      {
+        "key": "services",
+        "visible": true,
+        "title": "Services",
+        "subtitle": "What I deliver",
+        "limit": 0,
+        "buttons": [
+          {
+            "label": "More details",
+            "link": "#/services"
+          }
+        ]
+      },
+      {
+        "key": "portfolio",
+        "visible": true,
+        "title": "Portfolio",
+        "subtitle": "Key areas of work",
+        "limit": 0,
+        "buttons": [
+          {
+            "label": "More details",
+            "link": "#/portfolio"
+          }
+        ]
+      },
+      {
+        "key": "cta",
+        "visible": true,
+        "title": "",
+        "subtitle": "",
+        "limit": 0,
+        "buttons": []
+      },
+      {
+        "key": "testimonials",
+        "visible": true,
+        "title": "Strengths",
+        "subtitle": "What I bring to a network team",
+        "limit": 0,
+        "buttons": []
+      },
+      {
+        "key": "contact",
+        "visible": true,
+        "title": "Contact Me",
+        "subtitle": "Get in touch",
+        "limit": 0,
+        "buttons": [
+          {
+            "label": "More details",
+            "link": "#/contact"
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Full profile",
+    "image": "assets/uploads/about.svg",
+    "summary": "Results-driven network engineer with 15 years of progressive experience designing, deploying and governing ISP and IIG core IP and transmission infrastructure. Skilled at engineering resilient multi-vendor environments across Cisco, Juniper and Huawei platforms, and at orchestrating IPLC, IP transit and PNI connectivity with Tier-1 carriers and leading CDN providers.",
+    "body": "Proven ability to elevate network performance and reliability through strategic upstream bandwidth planning, intelligent load balancing and precise route engineering.\n\n**Career objective:** To lead network teams in building resilient, high-performance infrastructure and innovative connectivity solutions.",
+    "facts": [
+      {
+        "label": "Location",
+        "value": "Uttara, Dhaka, Bangladesh"
+      },
+      {
+        "label": "Languages",
+        "value": "Bengali (Fluent), English (Fluent)"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Key proficiencies and technologies",
+    "groups": [
+      {
+        "name": "Routing & Core IP",
+        "icon": "🌐",
+        "years": "",
+        "items": [
+          {
+            "name": "BGP (multi-homed)",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "IS-IS & OSPF",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "Performance & Routing Optimization",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "Upstream Bandwidth & Load Balancing",
+            "level": 0,
+            "home": true
+          }
+        ]
+      },
+      {
+        "name": "Transmission & Connectivity",
+        "icon": "🔗",
+        "years": "",
+        "items": [
+          {
+            "name": "IPLC, IP Transit & PNI",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "SDH: E1 to STM1 Cross-Connects",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "TDM & EPL Data Services",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "Protection Schemes (MSP, SNCP)",
+            "level": 0,
+            "home": true
+          }
+        ]
+      },
+      {
+        "name": "Switching & Security",
+        "icon": "🔒",
+        "years": "",
+        "items": [
+          {
+            "name": "VLAN, STP & EtherChannel",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "ACL & Firewall",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "Network Security Enhancement",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "LAN/WAN Architecture",
+            "level": 0,
+            "home": true
+          }
+        ]
+      },
+      {
+        "name": "Multi-Vendor Platforms",
+        "icon": "🖥️",
+        "years": "",
+        "items": [
+          {
+            "name": "Cisco NCS, ASR, Catalyst & Nexus",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "Juniper MX, EX & SRX",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "Huawei NE40E, S9303 & S2300",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "Tejas & Huawei OSN",
+            "level": 0,
+            "home": true
+          }
+        ]
+      },
+      {
+        "name": "Voice & Signaling",
+        "icon": "📞",
+        "years": "",
+        "items": [
+          {
+            "name": "SIP",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "ISUP / SS7",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "Huawei SoftX3000 & UMG 8900",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "Dialogic Gateways",
+            "level": 0,
+            "home": true
+          }
+        ]
+      },
+      {
+        "name": "Planning & Operations",
+        "icon": "📈",
+        "years": "",
+        "items": [
+          {
+            "name": "Network Infrastructure Planning",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "Monitoring and Maintenance",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "Backbone Network Oversight",
+            "level": 0,
+            "home": true
+          },
+          {
+            "name": "Traffic Management & Disaster Recovery",
+            "level": 0,
+            "home": true
+          }
+        ]
+      }
+    ],
+    "tools": [
+      "PRTG",
+      "MRTG",
+      "N2000",
+      "U2000",
+      "Linux"
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "Career history",
+    "items": [
+      {
+        "role": "Manager, Core Network Operation",
+        "company": "BEXIMCO IT Division",
+        "location": "",
+        "start": "Jul 2025",
+        "end": "Present",
+        "logo": "",
+        "keyRole": "Plan, deploy and optimize ISP and IIG core IP and transmission networks.",
+        "brief": "Plan, deploy and optimize ISP and IIG core IP and transmission networks.\nProvision IPLC, IP transit and PNI circuits with Tier-1 transit and CDN providers.\nDesign multi-homed BGP, IS-IS, OSPF and LAN/WAN architectures.",
+        "description": "- Provision IPLC, IP transit and PNI circuits with Tier-1 transit and CDN providers; work with upstream providers to resolve complex routing and global path issues.\n- Plan upstream bandwidth, load balancing and route manipulation to improve network performance.\n- Design multi-homed BGP, IS-IS, OSPF and LAN/WAN architectures with bandwidth management.\n- Configure and troubleshoot VLAN, ACL, firewall, STP and port-channel/EtherChannel setups.\n- Manage a multi-vendor estate: Cisco (NCS 5504, ASR 9000/900/1000, Catalyst 2950–4948, Nexus), Juniper (MX5–MX104, EX3200/3300/4200) and Huawei (NE40E, S9303, S2300).",
+        "tags": [
+          "BGP",
+          "IS-IS",
+          "OSPF",
+          "IPLC",
+          "IP Transit",
+          "PNI"
+        ],
+        "home": true
+      },
+      {
+        "role": "Deputy Manager, Core Network Operation",
+        "company": "BEXIMCO IT Division",
+        "location": "",
+        "start": "Jan 2023",
+        "end": "Jun 2025",
+        "logo": "",
+        "keyRole": "ISP and IIG core IP and transmission networks.",
+        "brief": "Core Network Operation team, with the same core duties listed under the Manager role: core IP and transmission networks, upstream circuits and the multi-vendor estate.",
+        "description": "Core Network Operation team, with the same core duties listed under the Manager role. Promoted to Manager in July 2025.",
+        "tags": [],
+        "home": true
+      },
+      {
+        "role": "Assistant Manager, Core Network Operation",
+        "company": "BEXIMCO IT Division",
+        "location": "",
+        "start": "Oct 2017",
+        "end": "Dec 2022",
+        "logo": "",
+        "keyRole": "ISP and IIG core IP and transmission networks.",
+        "brief": "Core Network Operation team, with the same core duties listed under the Manager role: core IP and transmission networks, upstream circuits and the multi-vendor estate.",
+        "description": "Core Network Operation team, with the same core duties listed under the Manager role. Promoted to Deputy Manager in January 2023.",
+        "tags": [],
+        "home": true
+      },
+      {
+        "role": "Senior Engineer, Transmission & IP Network Technology",
+        "company": "Global Voice Telecom Limited",
+        "location": "",
+        "start": "Apr 2015",
+        "end": "Sep 2017",
+        "logo": "",
+        "keyRole": "Maintained the data communication system and IP backbone; led network planning, redundancy design, migration and expansion.",
+        "brief": "Maintained the data communication system and IP backbone (BGP, IPLC).\nLed network planning, redundancy design, migration and expansion.\nProvisioned E1–STM1 cross-connects on Tejas 1600C/1400 and Huawei OSN 1500/8800.",
+        "description": "- Configured and troubleshot Juniper (MX10, MX104, EX4200, EX3200, SRX240) and Huawei (NE40E, S9303, S2300, Eu1000E) routers, switches and firewalls.\n- Maintained the data communication system and IP backbone (BGP, IPLC); led network planning, redundancy design, migration and expansion.\n- Managed traffic shifting, disaster recovery plans and database maintenance for uninterrupted operations.\n- Mapped transmission routes and provisioned E1–STM1 cross-connects for IPLC, ICX, IP transit and signaling circuits on Tejas 1600C/1400 and Huawei OSN 1500/8800.\n- Configured TDM (VC-4, VC-3, VC-12), EPL data services and protection schemes (MSP, SNCP).\n- Planned fiber network, ran health checks, analyzed NE performance and alarms, identified root causes and reported to management.",
+        "tags": [
+          "Juniper",
+          "Huawei",
+          "Tejas",
+          "SDH"
+        ],
+        "home": true
+      },
+      {
+        "role": "Engineer, Network Operation",
+        "company": "Global Voice Telecom Limited",
+        "location": "",
+        "start": "Sep 2012",
+        "end": "Mar 2015",
+        "logo": "",
+        "keyRole": "Managed VoIP (SIP, ISUP/SS7) on Huawei SoftX3000, UMG 8900 and Dialogic gateways.",
+        "brief": "Managed VoIP (SIP, ISUP/SS7) on Huawei SoftX3000, UMG 8900 and Dialogic gateways.\nOptimized traffic metrics, monitored congestion and improved trunk route utilization.\nPrimary contact for carriers/ICX on technical issues.",
+        "description": "- Resolved alarms by severity using N2000, U2000, PRTG and MRTG.\n- Optimized traffic metrics, monitored congestion and improved trunk route utilization.\n- Handled trouble tickets and escalations; primary contact for carriers/ICX on technical issues.",
+        "tags": [
+          "SIP",
+          "SS7",
+          "PRTG"
+        ],
+        "home": true
+      }
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "subtitle": "Degrees, certifications and training",
+    "items": [
+      {
+        "degree": "MBA",
+        "school": "American International University-Bangladesh",
+        "year": "2021",
+        "duration": "",
+        "dept": "Business Administration",
+        "logo": "",
+        "brief": "Business Administration",
+        "description": "",
+        "home": true
+      },
+      {
+        "degree": "MSc in Electrical & Electronics Engineering",
+        "school": "American International University-Bangladesh",
+        "year": "2017",
+        "duration": "",
+        "dept": "Electrical & Electronics Engineering",
+        "logo": "",
+        "brief": "Electrical & Electronics Engineering",
+        "description": "",
+        "home": true
+      },
+      {
+        "degree": "BSc in Electrical & Electronics Engineering",
+        "school": "American International University-Bangladesh",
+        "year": "2012",
+        "duration": "",
+        "dept": "Electrical & Electronics Engineering",
+        "logo": "",
+        "brief": "Electrical & Electronics Engineering",
+        "description": "",
+        "home": true
+      },
+      {
+        "degree": "Cisco Certified Network Professional (CCNP) Enterprise",
+        "school": "Cisco",
+        "year": "",
+        "duration": "",
+        "dept": "Certification",
+        "logo": "",
+        "brief": "Certification",
+        "description": "",
+        "home": true
+      },
+      {
+        "degree": "Cisco Certified Network Professional (CCNP) Security",
+        "school": "Cisco",
+        "year": "",
+        "duration": "",
+        "dept": "Certification",
+        "logo": "",
+        "brief": "Certification",
+        "description": "",
+        "home": true
+      },
+      {
+        "degree": "Juniper Networks Certified Associate (JNCIA-Junos)",
+        "school": "Juniper Networks",
+        "year": "",
+        "duration": "",
+        "dept": "Certification",
+        "logo": "",
+        "brief": "Certification",
+        "description": "",
+        "home": true
+      },
+      {
+        "degree": "Cisco Certified Specialist - Network Security Firewalls",
+        "school": "Cisco",
+        "year": "",
+        "duration": "",
+        "dept": "Certification",
+        "logo": "",
+        "brief": "Certification",
+        "description": "",
+        "home": false
+      },
+      {
+        "degree": "Cisco Certified Specialist - Enterprise Advanced Infrastructure Implementation",
+        "school": "Cisco",
+        "year": "",
+        "duration": "",
+        "dept": "Certification",
+        "logo": "",
+        "brief": "Certification",
+        "description": "",
+        "home": false
+      },
+      {
+        "degree": "Cisco Certified Specialist - Security Core",
+        "school": "Cisco",
+        "year": "",
+        "duration": "",
+        "dept": "Certification",
+        "logo": "",
+        "brief": "Certification",
+        "description": "",
+        "home": false
+      },
+      {
+        "degree": "Cisco Certified Specialist - Enterprise Core",
+        "school": "Cisco",
+        "year": "",
+        "duration": "",
+        "dept": "Certification",
+        "logo": "",
+        "brief": "Certification",
+        "description": "",
+        "home": false
+      },
+      {
+        "degree": "Cisco Certified Network Associate (CCNA)",
+        "school": "Cisco",
+        "year": "",
+        "duration": "",
+        "dept": "Certification",
+        "logo": "",
+        "brief": "Certification",
+        "description": "",
+        "home": false
+      },
+      {
+        "degree": "Linux RHCSA & RHCE",
+        "school": "Linux Pathshala",
+        "year": "",
+        "duration": "",
+        "dept": "Training",
+        "logo": "",
+        "brief": "Training",
+        "description": "",
+        "home": false
+      },
+      {
+        "degree": "CCNA",
+        "school": "Cisco Academy",
+        "year": "",
+        "duration": "",
+        "dept": "Training",
+        "logo": "",
+        "brief": "Training",
+        "description": "",
+        "home": false
+      },
+      {
+        "degree": "Huawei Data Communication Devices",
+        "school": "Huawei NE40 and S9303",
+        "year": "",
+        "duration": "",
+        "dept": "Training",
+        "logo": "",
+        "brief": "Training",
+        "description": "",
+        "home": false
+      },
+      {
+        "degree": "APRICOT 2025 & APNIC 59",
+        "school": "Malaysia",
+        "year": "2025",
+        "duration": "",
+        "dept": "Conference, fully funded fellowship",
+        "logo": "",
+        "brief": "Conference, fully funded fellowship",
+        "description": "",
+        "home": false
+      },
+      {
+        "degree": "bdNOG 4, 14 and 16",
+        "school": "Bangladesh Network Operators Group",
+        "year": "",
+        "duration": "",
+        "dept": "Conference",
+        "logo": "",
+        "brief": "Conference",
+        "description": "",
+        "home": false
+      },
+      {
+        "degree": "SANOG 39",
+        "school": "South Asian Network Operators Group",
+        "year": "",
+        "duration": "",
+        "dept": "Conference",
+        "logo": "",
+        "brief": "Conference",
+        "description": "",
+        "home": false
+      }
+    ]
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "What I deliver",
+    "items": [
+      {
+        "icon": "🗺️",
+        "title": "Network Planning & Design",
+        "brief": "Network infrastructure planning. Multi-homed BGP, IS-IS and OSPF design. LAN/WAN architecture with bandwidth management. Redundancy design, migration and expansion.",
+        "description": "- Network infrastructure planning.\n- Multi-homed BGP, IS-IS and OSPF design.\n- LAN/WAN architecture with bandwidth management.\n- Redundancy design, migration and expansion.",
+        "price": "",
+        "home": true
+      },
+      {
+        "icon": "🌐",
+        "title": "Upstream & Peering Connectivity",
+        "brief": "IPLC, IP transit and PNI provisioning. Coordination with Tier-1 carriers and CDN providers. Resolving complex routing and global path issues.",
+        "description": "- IPLC, IP transit and PNI provisioning.\n- Coordination with Tier-1 carriers and CDN providers.\n- Resolving complex routing and global path issues.",
+        "price": "",
+        "home": true
+      },
+      {
+        "icon": "📈",
+        "title": "Routing & Performance Optimization",
+        "brief": "Upstream bandwidth planning. Load balancing and route manipulation. Congestion monitoring and trunk utilization.",
+        "description": "- Upstream bandwidth planning.\n- Load balancing and route manipulation.\n- Congestion monitoring and trunk utilization.",
+        "price": "",
+        "home": true
+      },
+      {
+        "icon": "🔒",
+        "title": "Network Security",
+        "brief": "Firewall and ACL configuration. VLAN and STP troubleshooting. CCNP Security certified.",
+        "description": "- Firewall and ACL configuration.\n- VLAN and STP troubleshooting.\n- CCNP Security certified.",
+        "price": "",
+        "home": true
+      },
+      {
+        "icon": "🔗",
+        "title": "Transmission Networks",
+        "brief": "E1 to STM1 cross-connects. TDM and EPL data services. MSP and SNCP protection schemes. Fiber network planning.",
+        "description": "- E1 to STM1 cross-connects.\n- TDM and EPL data services.\n- MSP and SNCP protection schemes.\n- Fiber network planning.",
+        "price": "",
+        "home": true
+      },
+      {
+        "icon": "🛠️",
+        "title": "Operations & Disaster Recovery",
+        "brief": "Backbone network oversight. Traffic shifting and disaster recovery plans. Alarm analysis and root-cause reporting. Multi-vendor equipment management.",
+        "description": "- Backbone network oversight.\n- Traffic shifting and disaster recovery plans.\n- Alarm analysis and root-cause reporting.\n- Multi-vendor equipment management.",
+        "price": "",
+        "home": true
+      }
+    ]
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "Key areas of work",
+    "items": [
+      {
+        "title": "Multi-Homed Core Network Design",
+        "category": "IP Core",
+        "image": "assets/uploads/work-1.svg",
+        "summary": "Resilient ISP and IIG core with multi-homed BGP, IS-IS and OSPF.",
+        "description": "Design of multi-homed BGP, IS-IS, OSPF and LAN/WAN architectures with bandwidth management for ISP and IIG core networks at BEXIMCO IT Division.\n\n- Upstream bandwidth planning, load balancing and route manipulation.\n- Multi-vendor estate across Cisco, Juniper and Huawei.",
+        "tags": [
+          "BGP",
+          "IS-IS",
+          "OSPF"
+        ],
+        "liveUrl": "",
+        "codeUrl": "",
+        "home": true,
+        "gallery": []
+      },
+      {
+        "title": "IPLC, IP Transit & PNI Provisioning",
+        "category": "Connectivity",
+        "image": "assets/uploads/work-2.svg",
+        "summary": "Circuits with Tier-1 transit and CDN providers.",
+        "description": "Provisioning of IPLC, IP transit and PNI circuits with Tier-1 transit and CDN providers, working with upstream providers to resolve complex routing and global path issues.",
+        "tags": [
+          "IPLC",
+          "IP Transit",
+          "PNI"
+        ],
+        "liveUrl": "",
+        "codeUrl": "",
+        "home": true,
+        "gallery": []
+      },
+      {
+        "title": "SDH Transmission & Protection",
+        "category": "Transmission",
+        "image": "assets/uploads/work-3.svg",
+        "summary": "E1 to STM1 cross-connects with MSP and SNCP protection.",
+        "description": "Mapped transmission routes and provisioned E1–STM1 cross-connects for IPLC, ICX, IP transit and signaling circuits on Tejas 1600C/1400 and Huawei OSN 1500/8800 at Global Voice Telecom Limited.\n\n- TDM (VC-4, VC-3, VC-12) and EPL data services.\n- MSP and SNCP protection schemes.",
+        "tags": [
+          "Tejas",
+          "Huawei OSN",
+          "SDH"
+        ],
+        "liveUrl": "",
+        "codeUrl": "",
+        "home": true,
+        "gallery": []
+      },
+      {
+        "title": "Voice Network Operation & Monitoring",
+        "category": "Operations",
+        "image": "assets/uploads/work-4.svg",
+        "summary": "VoIP and SS7 operation with alarm and traffic monitoring.",
+        "description": "Managed VoIP (SIP, ISUP/SS7) on Huawei SoftX3000, UMG 8900 and Dialogic gateways at Global Voice Telecom Limited.\n\n- Alarms resolved by severity using N2000, U2000, PRTG and MRTG.\n- Congestion monitoring and improved trunk route utilization.",
+        "tags": [
+          "SIP",
+          "SS7",
+          "PRTG",
+          "MRTG"
+        ],
+        "liveUrl": "",
+        "codeUrl": "",
+        "home": false,
+        "gallery": []
+      }
+    ]
+  },
+  "cta": {
+    "title": "Need a core network expert?",
+    "subtitle": "Let's talk about your ISP, IIG or enterprise network.",
+    "image": "assets/uploads/cta.svg",
+    "button": {
+      "label": "Contact Me",
+      "link": "#/contact"
+    }
+  },
+  "testimonials": {
+    "title": "Strengths",
+    "subtitle": "What I bring to a network team",
+    "items": [
+      {
+        "quote": "Elevating network performance and reliability through upstream bandwidth planning, intelligent load balancing and precise route engineering.",
+        "name": "Performance",
+        "role": "From my career summary",
+        "photo": "",
+        "home": true
+      },
+      {
+        "quote": "Engineering resilient multi-vendor environments across Cisco, Juniper and Huawei platforms.",
+        "name": "Resilience",
+        "role": "From my career summary",
+        "photo": "",
+        "home": true
+      },
+      {
+        "quote": "Orchestrating IPLC, IP transit and PNI connectivity with Tier-1 carriers and leading CDN providers.",
+        "name": "Connectivity",
+        "role": "From my career summary",
+        "photo": "",
+        "home": true
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact Me",
+    "subtitle": "Get in touch",
+    "email": "shahriarshourobh@gmail.com",
+    "items": [
+      {
+        "label": "Email",
+        "icon": "email",
+        "value": "shahriarshourobh@gmail.com",
+        "link": "mailto:shahriarshourobh@gmail.com",
+        "home": true
+      },
+      {
+        "label": "Phone / WhatsApp",
+        "icon": "whatsapp",
+        "value": "+880 1818 664 214",
+        "link": "https://wa.me/8801818664214",
+        "home": true
+      },
+      {
+        "label": "Location",
+        "icon": "pin",
+        "value": "Uttara, Dhaka, Bangladesh",
+        "link": "",
+        "home": true
+      }
+    ],
+    "availability": "",
+    "formEndpoint": "https://formsubmit.co/ajax/shahriarshourobh@gmail.com",
+    "showForm": true
+  },
+  "pages": [],
+  "cv": {
+    "notice": "To send you this file, your name, email and basic technical details about your device and browser are shared with me so I know who downloaded it. Nothing is sold or shared with anyone else.",
+    "resume": {
+      "sections": [
+        {
+          "key": "summary",
+          "visible": true,
+          "title": "",
+          "limit": 0,
+          "detail": "brief"
+        },
+        {
+          "key": "skills",
+          "visible": true,
+          "title": "",
+          "limit": 0,
+          "detail": "brief"
+        },
+        {
+          "key": "experience",
+          "visible": true,
+          "title": "",
+          "limit": 0,
+          "detail": "brief"
+        },
+        {
+          "key": "education",
+          "visible": true,
+          "title": "",
+          "limit": 0,
+          "detail": "brief"
+        },
+        {
+          "key": "details",
+          "visible": true,
+          "title": "",
+          "limit": 0,
+          "detail": "brief"
+        }
+      ]
+    },
+    "cv": {
+      "sections": [
+        {
+          "key": "summary",
+          "visible": true,
+          "title": "",
+          "limit": 0,
+          "detail": "full"
+        },
+        {
+          "key": "experience",
+          "visible": true,
+          "title": "",
+          "limit": 0,
+          "detail": "full"
+        },
+        {
+          "key": "skills",
+          "visible": true,
+          "title": "",
+          "limit": 0,
+          "detail": "full"
+        },
+        {
+          "key": "education",
+          "visible": true,
+          "title": "",
+          "limit": 0,
+          "detail": "full"
+        },
+        {
+          "key": "details",
+          "visible": true,
+          "title": "",
+          "limit": 0,
+          "detail": "full"
+        }
+      ]
+    }
+  }
+}
