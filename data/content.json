@@ -42,6 +42,27 @@
         "login": "emailofshahriar@gmail.com",
         "role": "admin",
         "sections": []
+      },
+      {
+        "provider": "google",
+        "login": "shahriarshourobh@gmail.com",
+        "role": "editor",
+        "sections": [
+          "home",
+          "about",
+          "skills",
+          "experience",
+          "education",
+          "services",
+          "portfolio",
+          "cta",
+          "testimonials",
+          "contact",
+          "cv",
+          "pages",
+          "nav",
+          "site"
+        ]
       }
     ],
     "googleClientId": "",
