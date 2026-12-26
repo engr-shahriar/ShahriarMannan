@@ -125,7 +125,8 @@
       "secondaryButton": {
         "label": "See my work",
         "link": "#/portfolio"
-      }
+      },
+      "frame": "rounded"
     },
     "stats": [
       {
