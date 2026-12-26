@@ -36,6 +36,12 @@
         "login": "engr-shahriar",
         "role": "admin",
         "sections": []
+      },
+      {
+        "provider": "google",
+        "login": "emailofshahriar@gmail.com",
+        "role": "editor",
+        "sections": []
       }
     ],
     "googleClientId": "",
@@ -902,8 +908,20 @@
   },
   "pages": [],
   "cv": {
+    "enabled": true,
+    "buttonLabel": "Download CV / Résumé",
+    "showInHero": true,
+    "showInAbout": true,
+    "source": "generated",
+    "visitorChoice": true,
+    "requireDetails": true,
     "notice": "To send you this file, your name, email and basic technical details about your device and browser are shared with me so I know who downloaded it. Nothing is sold or shared with anyone else.",
+    "headline": "",
+    "photo": true,
     "resume": {
+      "enabled": true,
+      "label": "Résumé (1–2 pages, concise)",
+      "template": "modern",
       "sections": [
         {
           "key": "summary",
@@ -943,6 +961,9 @@
       ]
     },
     "cv": {
+      "enabled": true,
+      "label": "Full CV (complete history)",
+      "template": "executive",
       "sections": [
         {
           "key": "summary",
