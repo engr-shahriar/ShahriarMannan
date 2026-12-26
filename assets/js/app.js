@@ -312,7 +312,7 @@
   function eduCard(e, brief) {
     return `<div class="card edu reveal" id="item-${e._i}">
       <div class="tl-top">${e.logo ? img(e.logo, e.school, 'tl-logo') : ''}<div><h3>${esc(e.degree)}</h3><p class="muted">${esc(e.school)}</p></div></div>
-      ${e.year || e.duration ? `<p class="period inline">${esc([e.year, e.duration].filter(Boolean).join(' · '))}</p>` : ''}
+      <p class="period inline">${esc([e.year, e.duration].filter(Boolean).join(' · '))}</p>
       ${e.dept ? `<p class="key-role">${esc(e.dept)}</p>` : ''}
       ${brief ? `<div class="card-foot">${moreLink('#/education/' + e._i)}</div>` : (e.description ? `<div class="prose small">${md(e.description)}</div>` : '')}
     </div>`;
@@ -544,10 +544,10 @@
   async function notifyDownload(v) {
     if (cvCfg().requireDetails === false && !v.email) v.name = v.name || 'Anonymous visitor';
     const payload = { ...v, site: C.site.name, device: deviceInfo() };
-    const worker = window.PF.helperUrl(C);
-    if (worker) {
+    const { helper, cvDownload } = window.PF.SITE;
+    if (helper) {
       try {
-        const r = await fetch(worker + '/cv-download', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+        const r = await fetch(helper + cvDownload, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
         if (r.ok) { const j = await r.json().catch(() => ({})); if (j.ok) return; }
       } catch (e) { /* fall back below */ }
     }
